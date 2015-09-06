@@ -1,3 +1,12 @@
+## 6th Sept 2015 - Added loading level maps from JSON strings
+
+This allows a user to supply a JSON array of object attributes, which will be parsed into the level. It also allows users to define their own parsers for custom object types.
+
+Additional changes:
+
+- The Level interface now also requires that the `AddEntity(Drawable)` and `RemoveEntity(Drawable)` methods be implemented.
+- Image processing has been altered - any pixels with transparency will be treated as fully transparent rather than fully opaque.
+
 ## 6th Sept 2015 - Changed structure of Game/Screen/Level hierarchy
 
 To add a new Drawable, one must explicitly add it to either a Screen or a Level - one can no longer add it to a Game directly. For example:
