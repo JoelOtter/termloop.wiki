@@ -1,1 +1,27 @@
-Placeholder
+## 6th Sept 2015 - Changed structure of Game/Screen/Level hierarchy
+
+To add a new Drawable, one must explicitly add it to either a Screen or a Level - one can no longer add it to a Game directly. For example:
+
+```go
+game.AddEntity(entity)
+```
+
+will now be:
+
+```go
+game.Screen().AddEntity(entity)
+```
+
+To add an Entity to the current Level of the Game's current Screen:
+
+```go
+game.Screen().Level().AddEntity(entity)
+```
+
+## 5th Sept 2015 - Added entity creation from strings
+
+A string can be provided to create a Canvas, and an Entity can be created using a Canvas. Newlines in the string are interpreted as a new row in the Canvas. This is useful if you want to store complex 'sprites' as text files.
+
+## 4th Sept 2015 - Added audio playback, termloop/extra package
+
+The Termloop extras package contains code which is dependant on some external dependencies. In the case of audio, PortAudio and libsndfile are required.
