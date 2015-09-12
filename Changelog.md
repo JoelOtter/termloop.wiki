@@ -1,3 +1,9 @@
+## 12th Sept 2015 - Added mouse input to events
+
+Allows detection of mouse click events. Tested on OSX, should work on Linux - not a clue about Windows.
+
+Example added at _examples/click.go.
+
 ## 6th Sept 2015 - Added loading level maps from JSON strings
 
 This allows a user to supply a JSON array of object attributes, which will be parsed into the level. It also allows users to define their own parsers for custom object types.
