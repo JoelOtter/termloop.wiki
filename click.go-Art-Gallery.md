@@ -5,3 +5,6 @@ Feel free to add yours!
 
 ### "Sir Dino" - [@Wiwa4444](https://github.com/Wiwa4444)
 ![Sir Dino](http://i.imgur.com/9Odl7GJ.png)
+
+### "Joel" - [@Wiwa4444](https://github.com/Wiwa4444)
+![Jeol](http://i.imgur.com/5lJnmx0.png)
