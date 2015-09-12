@@ -1,6 +1,7 @@
 ## 12th Sept 2015 - Added mouse input to events
 
 Allows detection of mouse click events. Tested on OSX, should work on Linux - not a clue about Windows.
+[Edit: tested on Windows.]
 
 Example added at _examples/click.go.
 
