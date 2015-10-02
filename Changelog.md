@@ -1,3 +1,7 @@
+## 2nd October 2015 - Export Entities
+
+The `Entities` slice in Screen and BaseLevel is exported. This could be used to, for example, reorder entities so that the Z-ordering can be controlled.
+
 ## 12th Sept 2015 - Added mouse input to events
 
 Allows detection of mouse click events. Tested on OSX, should work on Linux - not a clue about Windows.
