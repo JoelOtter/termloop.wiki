@@ -1,3 +1,12 @@
+## 4th November 2015 - Optional framerate limiting (via [@jodizzle](http://github.com/jodizzle))
+
+Framerate can now be optionally limited by calling:
+```go
+Screen.SetFps(float64)
+```
+
+By default there is no framerate limit. Limiting the framerate may reduce unnecessary CPU usage, as most terminal emulators will have a hard-coded refresh rate anyway.
+
 ## 2nd October 2015 - Export Entities
 
 The `Entities` slice in Screen and BaseLevel is exported. This could be used to, for example, reorder entities so that the Z-ordering can be controlled.
