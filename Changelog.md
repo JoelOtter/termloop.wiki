@@ -1,3 +1,9 @@
+## 27th November 2015 - Change Termbox input mode to Alt. Disable Esc key.
+
+This change needed to be made due to idiosyncrasies with how escape sequences are handled by Termbox. The default exit key for a Termloop game is now Ctrl+C. A method, `Game.SetEndKey(Key)` has been added to allow this end key to be changed.
+
+See [#21](https://github.com/JoelOtter/termloop/issues/21) for more details.
+
 ## 4th November 2015 - Optional framerate limiting (via [@jodizzle](http://github.com/jodizzle))
 
 Framerate can now be optionally limited by calling:
