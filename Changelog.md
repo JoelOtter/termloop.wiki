@@ -1,3 +1,13 @@
+## 28th July 2016 - Implement 'pixel mode'
+
+Pixel mode tells the Screen to draw two 'pixels' to each terminal character, by use of the half-block Unicode character. To use, simply call the method on your Screen:
+
+```go
+game.Screen().EnablePixelMode()
+```
+
+You should then treat the canvas as a normal canvas, albeit with twice the height, but only use the `Bg` field of cells. The 'Fg' field will be ignored.
+
 ## 27th November 2015 - Change Termbox input mode to Alt. Disable Esc key.
 
 This change needed to be made due to idiosyncrasies with how escape sequences are handled by Termbox. The default exit key for a Termloop game is now Ctrl+C. A method, `Game.SetEndKey(Key)` has been added to allow this end key to be changed.
